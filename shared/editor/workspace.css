@@ -1,0 +1,20 @@
+.nes-markdown-workspace { min-width:0; padding:16px; }
+.nes-editor-actions { margin-bottom:12px; }
+.nes-markdown-workspace .md-toolbar { margin-bottom:8px;padding:4px 6px;border:1px solid #e6ebf2;border-radius:8px;background:#fff; }
+.nes-editor-panes {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:14px;height:clamp(420px,60vh,900px);}
+.nes-editor-input,.nes-editor-preview,.nes-editor-rail {min-width:0;min-height:0;height:100%;}
+.nes-editor-input .md-editor-host {height:100%;min-height:0;position:relative;}
+.nes-editor-input .cm-editor {height:100%;}
+.nes-editor-input .cm-scroller {overflow:auto;}
+.nes-editor-preview,.nes-editor-rail {overflow:auto;border:1px solid #e6ebf2;border-radius:8px;background:#fff;}
+.nes-editor-preview {padding:18px 22px;}
+.nes-editor-preview .studio-preview {padding:0;border:0;min-height:0;}
+.nes-editor-panes.mode-edit,.nes-editor-panes.mode-preview {grid-template-columns:minmax(0,1fr);}
+.nes-editor-panes.mode-edit .nes-editor-preview,.nes-editor-panes.mode-preview .nes-editor-input {display:none;}
+.nes-editor-panes.with-rail {grid-template-columns:minmax(0,1fr) minmax(0,1fr) 280px;}
+.nes-editor-panes.with-rail.mode-edit,.nes-editor-panes.with-rail.mode-preview {grid-template-columns:minmax(0,1fr) 280px;}
+@media(max-width:850px){.nes-editor-panes,.nes-editor-panes.with-rail {grid-template-columns:minmax(0,1fr);height:auto;grid-template-rows:none;}.nes-editor-input,.nes-editor-preview {height:420px;}.nes-editor-rail {max-height:300px;}}
+
+.nes-markdown-workspace .md-editor-placeholder {position:absolute;top:12px;left:46px;right:12px;pointer-events:none;font-size:13px;line-height:1.85;}
+.studio-shell .nes-markdown-workspace .cm-editor {border:1px solid #e6ebf2;border-radius:8px;height:100%;min-height:0;}
+.studio-shell .nes-markdown-workspace .md-toolbar {padding:4px 6px;border:1px solid #e6ebf2;border-radius:8px;}
